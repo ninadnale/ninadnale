@@ -1,8 +1,13 @@
 ### Hi there 👋
 
-🔭 **I’m currently working on** enhancing automation solutions with DevOps. <br>
-<br>
-💬 Ask me about Automation, Cloud, DevOps. <br>
+🔭  I’m an Analytics & Data Engineer passionate about building scalable data pipelines, real-time analytics platforms, and AI-powered insights that drive measurable business impact. My work spans ETL design, data modeling, cloud engineering (AWS, Azure), and advanced analytics with SQL, Python, dbt, and Apache Spark.
+
+**I’m currently working on** solving complex data problems at Carvana, leveraging AI/LLMs for analytics automation, and optimizing data workflows for decision-making and aiding business growth while doing so. 
+
+I recently completed a [Data Engineering certification by DeepLearning.AI & AWS](https://www.coursera.org/account/accomplishments/specialization/8RS34L8MTKR7), gaining hands-on experience in cloud-native data pipelines, streaming vs. batch processing, data lakes, and analytics orchestration using tools like AWS Glue, Redshift, and Apache Spark. This strengthened my ability to design scalable, production-ready data workflows for real-world business use cases.
+
+<br><br>
+💬 Ask me about Analytics, Data, Business, Automation. <br>
 📫 How to reach me:<br>
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ninadnale/)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ninadnale@gmail.com) 
@@ -10,7 +15,10 @@
 
 # 💻 Tech Stack:
 ![Snowflake](https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=for-the-badge&logo=snowflake&logoColor=white)
-
+[![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white)](#)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=flat-square&logo=apachespark&logoColor=black)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?logo=databricks&logoColor=fff)
+![Tableau](https://custom-icon-badges.demolab.com/badge/Tableau-0176D3?logo=tableau&logoColor=fff)
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
