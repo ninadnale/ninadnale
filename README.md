@@ -1,5 +1,7 @@
 ### Hi there 👋
 
+Cooking at work these days: [https://github.com/ninad-nale-carvana](https://github.com/ninad-nale-carvana)
+
 🔭  I’m an Analytics & Data Engineer passionate about building scalable data pipelines, real-time analytics platforms, and AI-powered insights that drive measurable business impact. My work spans ETL design, data modeling, cloud engineering (AWS, Azure), and advanced analytics with SQL, Python, dbt, and Apache Spark.
 
 **I’m currently working on** solving complex data problems at Carvana, leveraging AI/LLMs for analytics automation, and optimizing data workflows for decision-making and aiding business growth while doing so. 
